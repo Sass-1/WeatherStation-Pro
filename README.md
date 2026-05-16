@@ -4,8 +4,8 @@
 
 | Nom | Rôle |
 |-----|------|
-| **Dülze Hkloë Sassie Shaikelta LOUIS** 
-| **Jean Jifferson DELLY** 
+| **Dülze Hkloë Sassie Shaikelta LOUIS** | Développeur principal & Architecte logiciel |
+| **Jean Jifferson DELLY** | Responsable matériel & Documentation|
 
 ##  Description du projet
 
