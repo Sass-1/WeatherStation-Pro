@@ -81,7 +81,7 @@ Le code est organisé en **8 sections claires** :
 | Navigation 4 écrans | Le bouton vert cycle entre les écrans 1/4, 2/4, 3/4, 4/4 | Identique | ✅ |
 | Alerte température > 35°C | LED rouge + 2 bips + servo à 90° | Identique | ✅ |
 | Alerte humidité > 80% | LED bleue + 1 bip long grave | Identique | ✅ |
-| Alerte CO2 > 70% | LED rouge + 3 bips aigus + servo à 90° | Identique | ✅ |
+| Alerte CO2 > 70% | LED rouge + 1 bip aigu + servo à 90° | Identique | ✅ |
 | Transition entre alertes | Le bon son est rejoué à chaque changement d'alerte | Identique | ✅ |
 | Reset alarme | Le bouton rouge coupe immédiatement le buzzer | Identique | ✅ |
 | Historique min/max | Les valeurs min/max sont mises à jour en temps réel | Identique | ✅ |
